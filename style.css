@@ -1,0 +1,126 @@
+/* ---- Reset & Base ---- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #f8ecff, #e6f2ff);
+  color: #333;
+  line-height: 1.7;
+  scroll-behavior: smooth;
+}
+
+/* ---- Header ---- */
+header {
+  text-align: center;
+  padding: 100px 20px 60px;
+  color: #222;
+}
+
+.logo {
+  font-size: 1.8em;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+header h1 {
+  font-size: 2.8em;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+header p {
+  font-size: 1.2em;
+  color: #555;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+/* ---- Sections ---- */
+section {
+  padding: 80px 20px;
+  text-align: center;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+h2 {
+  font-size: 2em;
+  color: #222;
+  margin-bottom: 30px;
+  position: relative;
+}
+
+h2::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 3px;
+  background: #c79efc;
+  margin: 10px auto 0;
+  border-radius: 2px;
+}
+
+/* ---- About ---- */
+#about p {
+  max-width: 750px;
+  margin: 0 auto;
+  font-size: 1.05em;
+  color: #555;
+}
+
+/* ---- Features ---- */
+.features {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 40px;
+  margin-top: 40px;
+}
+
+.feature {
+  background: rgba(255, 255, 255, 0.6);
+  backdrop-filter: blur(10px);
+  border-radius: 20px;
+  padding: 30px;
+  width: 280px;
+  box-shadow: 0 4px 25px rgba(0,0,0,0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.feature:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 30px rgba(0,0,0,0.12);
+}
+
+.feature h3 {
+  font-size: 1.3em;
+  margin-bottom: 10px;
+}
+
+.feature p {
+  font-size: 0.95em;
+  color: #555;
+}
+
+/* ---- Typeform ---- */
+iframe {
+  border: none;
+  width: 100%;
+  max-width: 800px;
+  height: 600px;
+  border-radius: 16px;
+  margin-top: 30px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+}
+
+/* ---- Footer ---- */
+footer {
+  text-align: center;
+  padding: 40px;
+  font-size: 0.9em;
+  color: #777;
+}
